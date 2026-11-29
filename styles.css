@@ -740,3 +740,7 @@ footer .footer-links-icons{max-width:340px!important}
 /* books on the homepage: every cover the same height, none cropped */
 .mb-grid > li{container-type:inline-size}
 .mb-grid img{width:auto;height:138cqi;max-width:none;aspect-ratio:auto;margin-left:auto;margin-right:auto}
+/* speaking and consulting: a clear rule between the two columns */
+.sc-grid{position:relative}
+@media (min-width:821px){.sc-grid > .sc-col + .sc-col{position:relative}.sc-grid > .sc-col + .sc-col::before{content:"";position:absolute;left:-2.25rem;top:0;bottom:0;width:1px;background:linear-gradient(180deg,transparent,rgba(201,169,98,.75) 12%,rgba(201,169,98,.75) 88%,transparent)}}
+@media (max-width:820px){.sc-grid > .sc-col + .sc-col{border-top:1px solid rgba(201,169,98,.6);padding-top:2.5rem}}
