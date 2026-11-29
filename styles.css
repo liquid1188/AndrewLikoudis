@@ -737,3 +737,6 @@ footer .footer-links-icons{max-width:340px!important}
 @media (min-width:701px){.encounters-grid .enc-extra{display:none}}
 @media (hover:none){.gallery-item:hover{transform:none}.gallery-item:hover img{transform:none}.gallery-item:hover .img-frame{box-shadow:0 8px 25px -8px rgba(0,0,0,.2),inset 0 0 0 1px rgba(255,255,255,.3)}}
 .hero .hero-tagline{font-size:clamp(1.22rem,2.2vw,1.42rem);color:var(--text)}
+/* books on the homepage: every cover the same height, none cropped */
+.mb-grid > li{container-type:inline-size}
+.mb-grid img{width:auto;height:138cqi;max-width:none;aspect-ratio:auto;margin-left:auto;margin-right:auto}
