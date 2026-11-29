@@ -85,7 +85,7 @@
         .contact-quick-links{display:flex;justify-content:center;gap:.75rem;margin-bottom:1.25rem;flex-wrap:wrap}
         .contact-quick-links a{color:var(--gold);text-decoration:none;font-family:'Lato',sans-serif;font-size:.85rem}
         .contact-quick-links a:hover{color:#fff}
-        footer{background:var(--charcoal);color:var(--ivory);padding:2rem 1.5rem;text-align:center}
+        footer{background:var(--navy);color:var(--ivory);padding:2rem 1.5rem;text-align:center}
         .footer-quote{font-family:'Cormorant Garamond',serif;font-size:1.5rem;font-style:italic;color:rgba(255,255,255,.8);margin-bottom:.5rem;margin-top:0}
         .footer-attribution{font-family:'Lato',sans-serif;font-size:.75rem;color:var(--gold);margin-bottom:1.75rem}
         .footer-quote-section{position:relative;padding:2.25rem 1.5rem 1rem;text-align:center;overflow:hidden}
