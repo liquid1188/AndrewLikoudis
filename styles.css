@@ -671,3 +671,57 @@ footer .footer-links-icons{max-width:340px!important}
 .skip-link{position:absolute;left:-9999px;top:0;z-index:2000;background:var(--burgundy,#722f37);color:#fff;padding:.6rem 1rem;font-family:'Lato',sans-serif;font-size:.85rem;border-radius:0 0 6px 0}
 .skip-link:focus{left:0}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
+
+/* ===== Homepage, November 2026 =====
+   The work leads: one book, then the writing, then the other books. Logos sit still, one endorsement speaks,
+   speaking and consulting share a section. Covers keep their own proportions and square corners. */
+.mast-strip{padding:1.5rem 1.5rem 1.7rem;background:var(--cream);border-top:1px solid rgba(201,169,98,.18);border-bottom:1px solid rgba(201,169,98,.18);text-align:center}
+.mast-label{font-family:'Lato',sans-serif;font-size:.68rem;letter-spacing:.1em;text-transform:uppercase;font-weight:700;color:var(--gold-dark);margin:0 0 1.1rem}
+.mast-list{list-style:none;margin:0 auto;padding:0;max-width:1180px;display:grid;grid-template-columns:repeat(8,minmax(0,1fr));justify-items:center;align-items:center;gap:1.3rem 2rem}
+.mast-list li{display:flex;align-items:center}
+.mast-list img{height:38px;width:auto;max-width:100%;object-fit:contain;opacity:.88}
+.mast-list img.mast-sq{height:44px;width:44px;object-fit:cover;border-radius:6px}
+.mast-list img.mast-tall{height:44px;max-width:100%}
+@media (max-width:900px){.mast-list{grid-template-columns:repeat(4,minmax(0,1fr));max-width:560px;gap:1.2rem 1.4rem}}
+@media (max-width:640px){.mast-list img{height:28px}.mast-list img.mast-sq{height:34px;width:34px}.mast-list img.mast-tall{height:32px}}
+
+.fb-sec.fb-lead{padding:4.75rem 1.5rem}
+.fb-sec .fb-card-lead{background:none;border:0;border-radius:0;padding:0;max-width:1040px;margin:0 auto;gap:clamp(2rem,5vw,4.5rem)}
+.fb-card-lead .fb-cover img{width:min(330px,32vw);border-radius:2px;box-shadow:0 26px 50px -22px rgba(0,0,0,.75)}
+.fb-card-lead .fb-title{font-size:clamp(2.6rem,5vw,3.6rem)}
+.fb-card-lead .fb-sub{font-size:1.35rem}
+.fb-desc{font-family:'Cormorant Garamond',serif;font-size:1.5rem;line-height:1.3;color:#fff;margin:0 0 .9rem;max-width:30ch}
+.fb-more{font-family:'Lato',sans-serif;font-size:.84rem;color:rgba(255,255,255,.72);margin:1.1rem 0 0}
+.fb-more a{color:var(--gold);text-underline-offset:3px}
+@media (max-width:640px){.fb-sec.fb-lead{padding:3rem 1.25rem}.fb-card-lead .fb-cover img{width:min(230px,62vw)}.fb-desc{margin-left:auto;margin-right:auto}}
+
+.sel-writing{padding:4rem 1.5rem}
+.more-books{padding:4rem 1.5rem}
+.mb-grid{list-style:none;margin:0 auto;padding:0;max-width:1040px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:2.5rem 2.25rem;align-items:start}
+.mb-grid a{display:block;text-decoration:none;color:inherit}
+.mb-grid img{display:block;width:100%;height:auto;aspect-ratio:2/3;object-fit:contain;object-position:center bottom;filter:drop-shadow(0 12px 14px rgba(0,0,0,.26));margin-bottom:1.1rem;transition:transform .2s}
+.mb-grid a:hover img,.mb-grid a:focus-visible img{transform:translateY(-3px)}
+.mb-role{display:block;font-family:'Lato',sans-serif;font-size:.66rem;letter-spacing:.1em;text-transform:uppercase;font-weight:700;color:var(--gold-dark);margin-bottom:.3rem}
+.mb-grid strong{display:block;font-family:'Cormorant Garamond',serif;font-weight:600;font-size:1.3rem;line-height:1.18;color:var(--charcoal)}
+.mb-grid a:hover strong{color:var(--burgundy)}
+.mb-sub{display:block;font-family:'Libre Baskerville',serif;font-size:.8rem;line-height:1.5;color:var(--text-light);margin-top:.35rem}
+@media (max-width:900px){.mb-grid{grid-template-columns:repeat(2,minmax(0,1fr));max-width:560px;gap:2.2rem 1.5rem}}
+
+.sc-duo{padding:4.5rem 1.5rem}
+.sc-grid{max-width:1040px;margin:0 auto;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:3rem 4.5rem;align-items:start}
+.sc-col h3{font-family:'Cormorant Garamond',serif;font-weight:600;font-size:1.9rem;line-height:1.1;color:var(--burgundy);margin:0 0 .8rem}
+.sc-lede{font-family:'Libre Baskerville',serif;font-size:1rem;line-height:1.7;color:var(--text);margin:0 0 1.4rem}
+.sc-list{margin:0 0 1.8rem;border-top:1px solid rgba(201,169,98,.45)}
+.sc-list div{padding:.95rem 0;border-bottom:1px solid rgba(201,169,98,.3)}
+.sc-list dt{font-family:'Lato',sans-serif;font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;font-weight:700;color:var(--gold-dark);margin-bottom:.25rem}
+.sc-list dd{margin:0;font-family:'Lato',sans-serif;font-size:.95rem;line-height:1.6;color:var(--text)}
+@media (max-width:820px){.sc-grid{grid-template-columns:1fr;gap:3rem}}
+
+.one-endorse{padding:4.5rem 1.5rem}
+.one-endorse figure{max-width:760px;margin:0 auto;padding-left:1.5rem;border-left:2px solid var(--gold)}
+.one-endorse blockquote{margin:0;font-family:'Cormorant Garamond',serif;font-style:italic;font-size:clamp(1.3rem,2.3vw,1.62rem);line-height:1.5;color:var(--charcoal)}
+.one-endorse figcaption{display:flex;align-items:center;gap:1rem;margin-top:1.4rem;font-family:'Lato',sans-serif;font-size:.84rem;line-height:1.5;color:var(--text-light)}
+.one-endorse figcaption img{width:60px;height:60px;border-radius:50%;object-fit:cover;object-position:center 22%;flex:none}
+.one-endorse figcaption strong{display:block;color:var(--burgundy);font-size:.95rem}
+.oe-more{max-width:760px;margin:1.6rem auto 0;padding-left:1.5rem;font-family:'Lato',sans-serif;font-size:.86rem}
+.oe-more a{color:var(--burgundy);text-underline-offset:3px}
