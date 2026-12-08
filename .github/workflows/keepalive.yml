@@ -1,0 +1,25 @@
+# GitHub switches off scheduled workflows in public repos after 60 days
+# with no commits. Once a week, if the last commit is over 45 days old,
+# this pushes an empty commit so the site's timed rebuilds never stall.
+name: Keep scheduled workflows active
+on:
+  schedule:
+    - cron: "40 8 * * 3"   # Wednesdays
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  keepalive:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          last=$(git log -1 --format=%ct)
+          age_days=$(( ($(date +%s) - last) / 86400 ))
+          echo "Last commit was $age_days days ago"
+          if [ "$age_days" -ge 45 ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898281+github-actions[bot]@users.noreply.github.com"
+            git commit --allow-empty -m "Keep scheduled workflows active"
+            git push
+          fi
