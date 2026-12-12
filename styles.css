@@ -784,3 +784,5 @@ footer .footer-attribution{margin-bottom:1.25rem!important}
 /* floating Work With Me: keep it clear of the phone browser's bottom toolbar */
 @media (max-width:900px){.floating-wwm{bottom:calc(72px + env(safe-area-inset-bottom,0px));right:16px}}
 @media (max-width:900px) and (display-mode:standalone){.floating-wwm{bottom:calc(20px + env(safe-area-inset-bottom,0px))}}
+.mast-list img.mast-wof{height:50px}
+@media (max-width:640px){.mast-list img.mast-wof{height:38px}}
