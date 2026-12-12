@@ -781,3 +781,6 @@ footer .footer-attribution{margin-bottom:1.25rem!important}
 /* view desktop/mobile toggle: its own centered row at the very bottom of the footer */
 .view-toggle-row{width:100%;display:flex;justify-content:center;text-align:center;grid-column:1/-1}
 .view-toggle-row .view-toggle{margin:.5rem auto 0}
+/* floating Work With Me: keep it clear of the phone browser's bottom toolbar */
+@media (max-width:900px){.floating-wwm{bottom:calc(72px + env(safe-area-inset-bottom,0px));right:16px}}
+@media (max-width:900px) and (display-mode:standalone){.floating-wwm{bottom:calc(20px + env(safe-area-inset-bottom,0px))}}
