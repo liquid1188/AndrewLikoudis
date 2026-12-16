@@ -786,3 +786,41 @@ footer .footer-attribution{margin-bottom:1.25rem!important}
 @media (max-width:900px) and (display-mode:standalone){.floating-wwm{bottom:calc(20px + env(safe-area-inset-bottom,0px))}}
 .mast-list img.mast-wof{height:50px}
 @media (max-width:640px){.mast-list img.mast-wof{height:38px}}
+/* Dec 2026: publication strip, press text labels, ecclesial recognition */
+.mast-list{grid-template-columns:repeat(6,minmax(0,1fr));max-width:1100px}
+@media (max-width:900px){.mast-list{grid-template-columns:repeat(3,minmax(0,1fr));max-width:480px}}
+.mast-intl{margin:1.2rem auto 0;max-width:720px;font-family:'Cormorant Garamond',serif;font-style:italic;font-size:1.02rem;color:var(--text-light);line-height:1.4}
+.article-pub.press-txt{font-family:'Cormorant Garamond',serif;font-style:italic;font-weight:600;font-size:.98rem;color:var(--burgundy);background:none;letter-spacing:0;text-transform:none;text-align:center;line-height:1.1}
+.er-wrap{margin:3rem auto 0;padding-top:2.25rem;border-top:1px solid rgba(201,169,98,.35);max-width:1100px;text-align:center}
+.er-title{font-family:'Cormorant Garamond',serif;font-size:1.7rem;font-weight:600;color:var(--text);margin:0}
+.er-lede{max-width:620px;margin:.6rem auto 0;color:var(--text-light);font-size:.95rem;line-height:1.55}
+.er-grid{list-style:none;padding:0;margin:2rem auto 0;display:flex;flex-wrap:wrap;justify-content:center;gap:1.75rem 1rem;max-width:1120px}
+.er-grid li{display:flex;justify-content:center;flex:0 0 172px}
+.er-grid a{display:flex;flex-direction:column;align-items:center;text-decoration:none;color:inherit;width:100%;max-width:190px;padding:.5rem .25rem;border-radius:6px;transition:background .25s}
+.er-grid a:hover{background:rgba(201,169,98,.08)}
+.er-grid a:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.er-crest{display:flex;align-items:center;justify-content:center;width:110px;height:110px}
+.er-crest img{width:110px;height:110px;object-fit:contain;transition:transform .25s}
+.er-grid a:hover .er-crest img{transform:translateY(-3px)}
+.er-name{margin-top:.8rem;font-family:'Cormorant Garamond',serif;font-size:1.08rem;font-weight:600;line-height:1.2;color:var(--burgundy);min-height:2.6em;display:flex;align-items:flex-start;justify-content:center}
+.er-place{font-family:'Lato',sans-serif;font-size:.62rem;letter-spacing:.12em;text-transform:uppercase;color:var(--gold-dark);font-weight:700;margin-top:.15rem;line-height:1.4}
+@media (max-width:900px){.er-grid{max-width:600px}.er-grid li{flex-basis:170px}}
+@media (max-width:520px){.er-grid{gap:1.4rem .5rem}.er-grid li{flex-basis:46%}.er-crest,.er-crest img{width:92px;height:92px}}
+.pubwall{display:grid;grid-template-columns:repeat(5,minmax(0,160px));justify-content:center;justify-items:center;align-items:center;gap:1.35rem 1.75rem;max-width:960px;margin:2rem auto 0}
+.pubwall img{max-width:100%!important}
+@media (max-width:640px){.pubwall{grid-template-columns:repeat(3,minmax(0,1fr));gap:1.1rem .9rem;padding:0 .5rem}.pubwall img{height:30px!important}}
+.logos-note{font-family:'Lato',sans-serif;font-size:.72rem;color:var(--text-light);margin-top:.6rem}
+.fic-reception{padding:3rem 1.5rem}
+.fic-rec{list-style:none;padding:0;margin:1.75rem auto 0;max-width:760px}
+.fic-rec li{padding:.85rem 0;border-bottom:1px solid rgba(201,169,98,.25);line-height:1.55;font-size:.95rem;color:var(--text)}
+.fic-rec li:last-child{border-bottom:0}
+.fic-rec strong{font-family:'Cormorant Garamond',serif;font-size:1.1rem;margin-right:.35rem}
+.fic-rec a,.fic-held a{color:var(--burgundy);text-decoration:none;border-bottom:1px solid var(--gold)}
+.fic-held{max-width:760px;margin:1.5rem auto 0;text-align:center;font-size:.92rem;color:var(--text-light)}
+.fic-held span{display:block;font-family:'Lato',sans-serif;font-size:.62rem;letter-spacing:.14em;text-transform:uppercase;color:var(--gold-dark);font-weight:700;margin-bottom:.3rem}
+.fmw{margin-top:2.75rem;padding-top:2rem;border-top:1px solid rgba(201,169,98,.3)}
+.fmw-lede{font-size:.9rem;color:var(--text-light);margin:.25rem 0 .5rem;line-height:1.5}
+.fmw-link{display:flex;flex-direction:column;text-decoration:none;color:inherit}
+.fmw-link:hover .vid-thumb img{transform:scale(1.04)}
+.fmw-meta{display:block;margin-top:.35rem;font-family:'Lato',sans-serif;font-size:.74rem;line-height:1.5;color:var(--text-light)}
+.fmw-meta a{color:var(--burgundy);text-decoration:none;border-bottom:1px solid var(--gold)}
