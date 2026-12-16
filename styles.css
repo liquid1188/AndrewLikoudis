@@ -853,3 +853,16 @@ footer .footer-attribution{margin-bottom:1.25rem!important}
 @media (min-width:960px){.mast-intl{white-space:nowrap}}
 .mi-short{display:none}
 @media (max-width:959px){.mi-full{display:none}.mi-short{display:inline}.mast-intl{white-space:nowrap}}
+/* Lickity Split ad: more compact, so it sits below Work With Me in weight */
+.ls-ad{padding:2.75rem 1.5rem!important}
+.ls-ad .ls-wrap{max-width:980px;grid-template-columns:1.25fr .9fr;gap:2.5rem}
+.ls-ad .ls-brand{margin-bottom:.7rem;font-size:.68rem}
+.ls-ad .ls-brand svg{width:28px;height:28px}
+.ls-ad .ls-h{font-size:clamp(1.7rem,2.4vw,2.15rem);margin-bottom:.7rem}
+.ls-ad .ls-h span,.ls-ad .ls-h em{display:block;white-space:nowrap}
+.ls-ad .ls-p{font-size:.93rem;line-height:1.6;margin-bottom:.7rem;max-width:36rem}
+.ls-ad .ls-price{font-size:.86rem;margin-bottom:1.1rem}
+.ls-ad .ls-btn{padding:.75rem 1.15rem;font-size:.72rem}
+.ls-ad .ls-btns{flex-wrap:nowrap;gap:.6rem}
+@media (max-width:820px){.ls-ad{padding:2.25rem 1.25rem!important}.ls-ad .ls-wrap{grid-template-columns:1fr;gap:1.5rem}.ls-ad .ls-shots{max-width:300px}.ls-ad .ls-btn{padding:.7rem .9rem;letter-spacing:.07em}}
+@media (max-width:820px){.ls-ad .ls-shots{display:none}.ls-ad .ls-p{font-size:.9rem!important;line-height:1.55!important}.ls-ad .ls-price{font-size:.84rem!important;line-height:1.5!important;margin-bottom:1rem}.ls-ad .ls-h{font-size:1.75rem}}
