@@ -877,3 +877,4 @@ footer .footer-attribution{margin-bottom:1.25rem!important}
 .held-list a:hover{text-decoration:underline;text-decoration-color:var(--gold)}
 .held-list span{display:block;margin-top:.2rem;font-family:'Lato',sans-serif;font-size:.74rem;color:var(--text-light);white-space:nowrap}
 @media (max-width:700px){.held-list{grid-template-columns:1fr;gap:1rem}}
+.held-list li:last-child:nth-child(odd){grid-column:1 / -1}
