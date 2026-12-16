@@ -789,7 +789,7 @@ footer .footer-attribution{margin-bottom:1.25rem!important}
 /* Dec 2026: publication strip, press text labels, ecclesial recognition */
 .mast-list{grid-template-columns:repeat(6,minmax(0,1fr));max-width:1100px}
 @media (max-width:900px){.mast-list{grid-template-columns:repeat(3,minmax(0,1fr));max-width:480px}}
-.mast-intl{margin:1.2rem auto 0;max-width:720px;font-family:'Cormorant Garamond',serif;font-style:italic;font-size:1.02rem;color:var(--text-light);line-height:1.4}
+.mast-intl{margin:1.2rem auto 0;max-width:1100px;font-family:'Cormorant Garamond',serif;font-style:italic;font-size:1.02rem;color:var(--text-light);line-height:1.4}
 .article-pub.press-txt{font-family:'Cormorant Garamond',serif;font-style:italic;font-weight:600;font-size:.98rem;color:var(--burgundy);background:none;letter-spacing:0;text-transform:none;text-align:center;line-height:1.1}
 .er-wrap{margin:3rem auto 0;padding-top:2.25rem;border-top:1px solid rgba(201,169,98,.35);max-width:1100px;text-align:center}
 .er-title{font-family:'Cormorant Garamond',serif;font-size:1.7rem;font-weight:600;color:var(--text);margin:0}
@@ -850,3 +850,6 @@ footer .footer-attribution{margin-bottom:1.25rem!important}
 .sc-consult .btn-outline{color:#fff;border-color:rgba(201,169,98,.75);background:transparent}
 .sc-consult .btn-outline:hover{background:rgba(201,169,98,.16);color:#fff}
 @media (max-width:820px){.sc-grid > .sc-col{padding:2rem 1.4rem}.sc-grid > .sc-col + .sc-col{border-top:1px solid rgba(201,169,98,.35);padding-top:2rem}.sc-grid{gap:1.5rem}}
+@media (min-width:960px){.mast-intl{white-space:nowrap}}
+.mi-short{display:none}
+@media (max-width:959px){.mi-full{display:none}.mi-short{display:inline}.mast-intl{white-space:nowrap}}
