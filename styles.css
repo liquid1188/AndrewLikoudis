@@ -902,3 +902,6 @@ footer .footer-attribution{margin-bottom:1.25rem!important}
 /* Books page: library banner sits right under the two featured books */
 .lib-sec{padding:0 1.5rem .5rem}
 .lib-sec .er-wrap{margin-top:0;border-top:0;padding-top:2.75rem}
+
+/* video titles: no single word or number left alone on the last line */
+.vid-title,.vid-show{text-wrap:balance}
