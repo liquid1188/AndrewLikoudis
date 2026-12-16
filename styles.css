@@ -824,3 +824,29 @@ footer .footer-attribution{margin-bottom:1.25rem!important}
 .fmw-link:hover .vid-thumb img{transform:scale(1.04)}
 .fmw-meta{display:block;margin-top:.35rem;font-family:'Lato',sans-serif;font-size:.74rem;line-height:1.5;color:var(--text-light)}
 .fmw-meta a{color:var(--burgundy);text-decoration:none;border-bottom:1px solid var(--gold)}
+/* Speaking & Consulting: two distinct panels in one section */
+.sc-grid{gap:2rem;align-items:stretch;max-width:1100px}
+.sc-grid > .sc-col{display:flex;flex-direction:column;padding:2.5rem 2.4rem 2.4rem;border-radius:10px}
+.sc-grid > .sc-col + .sc-col::before{display:none}
+.sc-grid > .sc-col .btn{align-self:flex-start;margin-top:auto}
+.sc-mark{display:flex;align-items:center;justify-content:center;width:54px;height:54px;border-radius:50%;margin-bottom:1.1rem}
+.sc-eyebrow{font-family:'Lato',sans-serif;font-size:.68rem;letter-spacing:.2em;text-transform:uppercase;font-weight:700;margin:0 0 .45rem}
+.sc-speak{background:#fff;border:1px solid rgba(201,169,98,.4);border-top:3px solid var(--gold);box-shadow:0 14px 36px -22px rgba(114,47,55,.35)}
+.sc-speak .sc-mark{color:var(--burgundy);border:1px solid rgba(201,169,98,.7);background:var(--cream)}
+.sc-speak .sc-eyebrow{color:var(--gold-dark)}
+.sc-consult{background:linear-gradient(160deg,#2A1418,#3B1F26);border:1px solid rgba(201,169,98,.35);box-shadow:0 14px 36px -20px rgba(0,0,0,.55)}
+.sc-consult .sc-mark{color:var(--gold);border:1px solid rgba(201,169,98,.6);background:rgba(255,255,255,.04)}
+.sc-consult .sc-eyebrow{color:var(--gold)}
+.sc-consult h3{color:#fff}
+.sc-consult .sc-lede{color:rgba(255,255,255,.86)}
+.sc-consult .sc-list{border-top-color:rgba(201,169,98,.35)}
+.sc-consult .sc-list div{border-bottom-color:rgba(201,169,98,.22)}
+.sc-consult .sc-list dt{color:var(--gold)}
+.sc-consult .sc-list dd{color:rgba(255,255,255,.88)}
+.sc-consult .sc-quote{background:rgba(255,255,255,.06);border-left-color:var(--gold)}
+.sc-consult .sc-quote blockquote{color:rgba(255,255,255,.92)}
+.sc-consult .sc-quote figcaption strong{color:var(--gold)}
+.sc-consult .sc-quote figcaption span{color:rgba(255,255,255,.6)}
+.sc-consult .btn-outline{color:#fff;border-color:rgba(201,169,98,.75);background:transparent}
+.sc-consult .btn-outline:hover{background:rgba(201,169,98,.16);color:#fff}
+@media (max-width:820px){.sc-grid > .sc-col{padding:2rem 1.4rem}.sc-grid > .sc-col + .sc-col{border-top:1px solid rgba(201,169,98,.35);padding-top:2rem}.sc-grid{gap:1.5rem}}
