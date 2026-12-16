@@ -897,7 +897,7 @@ footer .footer-attribution{margin-bottom:1.25rem!important}
 /* library banner sentence: one line on wide screens, two set lines on phones */
 .lib-lede{max-width:none}
 .lib-lede span{white-space:nowrap}
-@media (max-width:760px){.lib-lede span{display:block}.lib-lede{font-size:min(.95rem,3.6vw);line-height:1.5}}
+@media (max-width:900px){.lib-lede span{display:block}.lib-lede{font-size:min(.95rem,3.02vw);line-height:1.55}}
 
 /* Books page: library banner sits right under the two featured books */
 .lib-sec{padding:0 1.5rem .5rem}
