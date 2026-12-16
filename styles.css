@@ -850,9 +850,6 @@ footer .footer-attribution{margin-bottom:1.25rem!important}
 .sc-consult .btn-outline{color:#fff;border-color:rgba(201,169,98,.75);background:transparent}
 .sc-consult .btn-outline:hover{background:rgba(201,169,98,.16);color:#fff}
 @media (max-width:820px){.sc-grid > .sc-col{padding:2rem 1.4rem}.sc-grid > .sc-col + .sc-col{border-top:1px solid rgba(201,169,98,.35);padding-top:2rem}.sc-grid{gap:1.5rem}}
-@media (min-width:960px){.mast-intl{white-space:nowrap}}
-.mi-short{display:none}
-@media (max-width:959px){.mi-full{display:none}.mi-short{display:inline}.mast-intl{white-space:nowrap}}
 /* Lickity Split ad: more compact, so it sits below Work With Me in weight */
 .ls-ad{padding:2.75rem 1.5rem!important}
 .ls-ad .ls-wrap{max-width:980px;grid-template-columns:1.25fr .9fr;gap:2.5rem}
@@ -866,3 +863,8 @@ footer .footer-attribution{margin-bottom:1.25rem!important}
 .ls-ad .ls-btns{flex-wrap:nowrap;gap:.6rem}
 @media (max-width:820px){.ls-ad{padding:2.25rem 1.25rem!important}.ls-ad .ls-wrap{grid-template-columns:1fr;gap:1.5rem}.ls-ad .ls-shots{max-width:300px}.ls-ad .ls-btn{padding:.7rem .9rem;letter-spacing:.07em}}
 @media (max-width:820px){.ls-ad .ls-shots{display:none}.ls-ad .ls-p{font-size:.9rem!important;line-height:1.55!important}.ls-ad .ls-price{font-size:.84rem!important;line-height:1.5!important;margin-bottom:1rem}.ls-ad .ls-h{font-size:1.75rem}}
+.mast-intl{white-space:nowrap}
+.mi-a,.mi-b{white-space:nowrap}
+@media (max-width:800px){.mast-intl{white-space:normal;font-size:min(1.02rem,3.35vw)}.mi-a,.mi-b{display:block}}
+@media (min-width:701px) and (max-width:900px){#press{padding-left:1rem!important;padding-right:1rem!important}#press .featured-articles{padding:1.1rem 1rem}#press .article-preview-item{grid-template-columns:6.25rem 1fr auto;column-gap:.8rem}#press .article-pub.press-logo{width:6.25rem;height:2.2rem}#press .article-title{font-size:.86rem}}
+@media (min-width:701px) and (max-width:745px){#press .article-preview-item{grid-template-columns:5.25rem 1fr auto;column-gap:.6rem}#press .article-pub.press-logo{width:5.25rem}#press .article-title{font-size:.82rem}}
