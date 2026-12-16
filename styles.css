@@ -905,3 +905,5 @@ footer .footer-attribution{margin-bottom:1.25rem!important}
 
 /* video titles: no single word or number left alone on the last line */
 .vid-title,.vid-show{text-wrap:balance}
+
+@media (max-width:900px){.lib-lede.lib-lede-home{font-size:min(.95rem,3.42vw)}}
