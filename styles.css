@@ -893,3 +893,8 @@ footer .footer-attribution{margin-bottom:1.25rem!important}
 .lib-find a:hover{color:var(--gold-dark)}
 @media (max-width:900px){.lib-grid{max-width:600px}.lib-grid li{flex-basis:170px}}
 @media (max-width:520px){.lib-grid li{flex-basis:46%}.lib-grid .er-name{font-size:.98rem;min-height:0}}
+
+/* library banner sentence: one line on wide screens, two set lines on phones */
+.lib-lede{max-width:none}
+.lib-lede span{white-space:nowrap}
+@media (max-width:760px){.lib-lede span{display:block}.lib-lede{font-size:min(.95rem,3.6vw);line-height:1.5}}
