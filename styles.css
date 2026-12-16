@@ -927,3 +927,30 @@ footer .footer-attribution{margin-bottom:1.25rem!important}
 .sc-quote img{width:48px;height:48px}
 .sc-quote blockquote{font-size:1rem;line-height:1.4}
 }
+
+/* To His Face feature: a little shorter on phones */
+@media (max-width:640px){
+.fb-sec.fb-lead{padding:2.25rem 1.25rem 2.4rem}
+.fb-card-lead .fb-cover img{width:min(190px,50vw)}
+.fb-card-lead .fb-title{font-size:2.3rem}
+.fb-card-lead .fb-sub{font-size:1.2rem}
+.fb-card-lead .fb-desc{font-size:1.32rem;margin-bottom:.7rem}
+.fb-sec .fb-card-lead{gap:1.4rem}
+}
+/* Selected Writing: slightly larger list */
+#writing .section-container{max-width:1080px}
+#writing .featured-articles{padding:1.75rem 1.75rem}
+#writing .article-preview-item{padding-top:.75rem;padding-bottom:.75rem}
+#writing .article-title{font-size:1.06rem}
+#writing .article-desc{font-size:.82rem;margin-top:.3rem}
+#writing .article-date{font-size:.76rem}
+#writing .article-pub{font-size:.6rem}
+@media (max-width:700px){
+.sel-writing{padding-left:1rem;padding-right:1rem}
+#writing .featured-articles{padding:1.1rem .9rem}
+#writing .article-title{font-size:1.08rem}
+#writing .article-desc{font-size:.84rem}
+#writing .article-preview-item{padding-top:.95rem;padding-bottom:.95rem}
+}
+/* Lickity Split block: one-sentence pitch on phones */
+@media (max-width:820px){.ls-ad .ls-more{display:none}.ls-ad{padding:1.9rem 1.25rem!important}}
