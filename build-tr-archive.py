@@ -12,7 +12,8 @@ copy. Run daily by .github/workflows/tr-archive.yml.
 import json, re, html, sys, urllib.request, urllib.error, urllib.parse
 from datetime import datetime, timezone
 
-API = "https://traditionandrenewal.substack.com/api/v1/archive?sort=new&limit=50"
+API = "https://traditionandrenewal.substack.com/api/v1/archive?sort=new&limit=20"
+# Dec 2026: Substack now rejects limit above 20 with a 400 (the archive went stale Nov 12 because of it).
 # Nov 2026: Substack dropped offset paging (offset is now rejected with a 400)
 # and wraps results as {"posts": [...], "nextCursor": "..."}; page with &cursor=.
 PATH = "tr-archive.json"
@@ -60,6 +61,13 @@ def main():
             pages += 1
             if not batch or not cursor or pages > 60:
                 break
+    except urllib.error.HTTPError as e:
+        if e.code == 400:
+            # a 400 means Substack changed what it accepts; fail loudly so the run shows red
+            print(f"Substack rejected the request ({e}); the request format needs updating")
+            return 1
+        print(f"could not reach Substack ({e}); archive left as is")
+        return 0
     except Exception as e:
         print(f"could not reach Substack ({e}); archive left as is")
         return 0
