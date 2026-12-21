@@ -971,7 +971,7 @@ footer .footer-attribution{margin-bottom:1.25rem!important}
 @media (max-width:640px){.fb-ch1{margin:1.3rem auto 0;text-align:center}}
 @media (min-width:1080px){.fb-sec .fb-card-lead{align-items:flex-start}.fb-ch1{position:absolute;top:0;right:0;width:226px;margin:0}.fb-card-lead .fb-badge,.fb-card-lead .fb-title,.fb-card-lead .fb-sub,.fb-card-lead .fb-desc,.fb-card-lead .fb-credits{max-width:calc(100% - 250px)}}
 @media (min-width:960px){
-.hero.hero-split{display:flex;align-items:center;text-align:left;min-height:clamp(540px,52vw,700px)!important;overflow:hidden;padding:6rem max(2.5rem,calc((100vw - 1160px)/2)) 4.5rem;justify-content:flex-start}
+.hero.hero-split{display:flex;align-items:center;text-align:left;min-height:clamp(560px,54vw,720px)!important;overflow:hidden;padding:6rem max(2.5rem,calc((100vw - 1160px)/2)) 4.5rem;justify-content:flex-start}
 .hero.hero-split::before{-webkit-mask-image:linear-gradient(to right,#000 0,#000 34%,transparent 60%);mask-image:linear-gradient(to right,#000 0,#000 34%,transparent 60%)}
 .hero-split .hero-content{max-width:600px;position:relative;z-index:2}
 .hero-split #hero-headshot{display:none}
@@ -981,9 +981,9 @@ footer .footer-attribution{margin-bottom:1.25rem!important}
 .hero-split .hero-last{font-style:italic}
 .hero-split .hero-tagline{margin-left:0;margin-right:0;text-align:left}
 .hero-split .hero-cta{justify-content:flex-start;margin-top:2.2rem}
-.hero-split .hero-portrait{display:block;position:absolute;bottom:0;right:max(0px,calc((100vw - 1500px)/2));height:96%;aspect-ratio:1041/984;margin:0;z-index:1;pointer-events:none}
-.hero-split .hero-portrait img{display:block;width:100%;height:100%;object-fit:contain;object-position:50% 100%}
-.hero.hero-split::before{-webkit-mask-image:none;mask-image:none}
+.hero-split .hero-portrait{display:block;position:absolute;top:0;bottom:0;right:0;width:min(60vw,770px);margin:0;z-index:1;pointer-events:none}
+.hero-split .hero-portrait img{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 50%;-webkit-mask-image:linear-gradient(to right,transparent 0,rgba(0,0,0,.5) 20%,#000 44%);mask-image:linear-gradient(to right,transparent 0,rgba(0,0,0,.5) 20%,#000 44%)}
+.hero.hero-split::before{-webkit-mask-image:linear-gradient(to right,#000 0,#000 36%,transparent 54%);mask-image:linear-gradient(to right,#000 0,#000 36%,transparent 54%)}
 }
 /* Press strip: larger label, quieter line under the logos. Dec 21 2026 */
 .mast-label{font-size:.84rem;letter-spacing:.15em;margin-bottom:1.25rem}
