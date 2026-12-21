@@ -954,3 +954,22 @@ footer .footer-attribution{margin-bottom:1.25rem!important}
 }
 /* Lickity Split block: one-sentence pitch on phones */
 @media (max-width:820px){.ls-ad .ls-more{display:none}.ls-ad{padding:1.9rem 1.25rem!important}}
+
+/* Home hero on desktop: name on the left, seated portrait on the right. Phones keep the centered layout. Dec 21 2026 */
+.hero-portrait,.hero-br{display:none}
+.fb-btns{display:flex;flex-wrap:wrap;gap:.8rem;align-items:center}
+.fb-btn-read{background:transparent;border:1px solid var(--gold);color:#fff;white-space:nowrap}
+.fb-btn-read:hover{background:var(--gold);color:#1E2A3A}
+@media (min-width:960px){
+.hero.hero-split{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr);align-items:center;gap:clamp(2.5rem,5vw,5rem);text-align:left;padding:6.5rem max(2.5rem,calc((100vw - 1160px)/2)) 4.5rem}
+.hero-split .hero-content{max-width:none}
+.hero-split #hero-headshot{display:none}
+.hero-split .hero-br{display:inline}
+.hero-split .hero-mid{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.hero-split .hero-subtitle{margin-bottom:1.4rem}
+.hero-split .hero-title{font-size:clamp(4.4rem,8vw,7rem);line-height:.96;margin-bottom:1.6rem;letter-spacing:0}
+.hero-split .hero-tagline{margin-left:0;margin-right:0;text-align:left}
+.hero-split .hero-cta{justify-content:flex-start;margin-top:2.2rem}
+.hero-split .hero-portrait{display:block;margin:0;justify-self:end;width:min(100%,440px)}
+.hero-split .hero-portrait img{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:center 22%;border-radius:2px;box-shadow:0 32px 60px -34px rgba(60,20,25,.55)}
+}
